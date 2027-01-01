@@ -69,10 +69,10 @@ export async function generateMetadata({ params }, parent) {
     //   ? `Explore ${data.preconstructions.length}+ pre construction condos in ${cityName}. Find affordable 1-4 bedroom new construction condos with updated floor plans & pricing.`
     //   : `Find new condos for sale in ${CapitalizeFirst(cityName)} | Check out plans, pricing, and availability`,
     title: !["calgary", "edmonton"].includes(city)
-      ? `New Pre Construction Condos in ${cityName}, Ontario (2026) | Condomonk`
-      : `${cityName} Pre Construction & New Condos For Sale (2026) | Condomonk`,
+      ? `New Pre Construction Condos in ${cityName}, Ontario (2027) | Condomonk`
+      : `${cityName} Pre Construction & New Condos For Sale (2027) | Condomonk`,
     description: !["calgary", "edmonton"].includes(city)
-      ? `Browse ${data.preconstructions.length}+ pre construction condos in ${cityName}, Ontario for 2026. Explore new condos with pricing, floor plans & VIP access. Updated daily.`
+      ? `Browse ${data.preconstructions.length}+ pre construction condos in ${cityName}, Ontario for 2027. Explore new condos with pricing, floor plans & VIP access. Updated daily.`
       : `Find new condos for sale in ${cityName} | Check out plans, pricing, and availability`,
   };
 }
@@ -130,7 +130,7 @@ export default async function CondosPage({ params }) {
         url,
         priceCurrency: "CAD",
         price,
-        priceValidUntil: "2026-12-31",
+        priceValidUntil: "2027-12-31",
         availability: "https://schema.org/InStock",
         seller: { "@type": "Organization", name: developerName },
         hasMerchantReturnPolicy: {

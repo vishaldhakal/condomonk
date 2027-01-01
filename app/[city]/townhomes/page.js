@@ -70,10 +70,10 @@ export async function generateMetadata({ params }, parent) {
     //   : `Find new Townhomes for sale in ${CapitalizeFirst(cityName)} | Check out plans, pricing, and availability`,
 
     title: !["calgary", "edmonton"].includes(city)
-      ? `New Pre Construction Townhomes in ${cityName}, Ontario (2026) | Condomonk`
-      : `${cityName} Pre Construction & New Townhomes For Sale (2026) | Condomonk`,
+      ? `New Pre Construction Townhomes in ${cityName}, Ontario (2027) | Condomonk`
+      : `${cityName} Pre Construction & New Townhomes For Sale (2027) | Condomonk`,
     description: !["calgary", "edmonton"].includes(city)
-      ? `Browse ${data.preconstructions.length}+ pre construction townhomes in ${cityName}, Ontario for 2026. Explore new townhomes with pricing, floor plans & VIP access. Updated daily.`
+      ? `Browse ${data.preconstructions.length}+ pre construction townhomes in ${cityName}, Ontario for 2027. Explore new townhomes with pricing, floor plans & VIP access. Updated daily.`
       : `Find new Townhomes for sale in ${cityName} | Check out plans, pricing, and availability`,
   };
 }
@@ -131,7 +131,7 @@ export default async function TownhomesPage({ params }) {
         url,
         priceCurrency: "CAD",
         price,
-        priceValidUntil: "2026-12-31",
+        priceValidUntil: "2027-12-31",
         availability: "https://schema.org/InStock",
         seller: { "@type": "Organization", name: developerName },
         hasMerchantReturnPolicy: {

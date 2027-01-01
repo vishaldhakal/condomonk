@@ -63,8 +63,8 @@ export async function generateMetadata({ params }, parent) {
     },
     metadataBase: new URL("https://condomonk.ca"),
     title: !["calgary", "edmonton"].includes(city)
-      ? `${data.preconstructions.length}+ Pre Construction Detached Homes in ${cityName} (2026)`
-      : `${CapitalizeFirst(cityName)} Pre Construction & New Detached homes For Sale (2026) | Condomonk`,
+      ? `${data.preconstructions.length}+ Pre Construction Detached Homes in ${cityName} (2027)`
+      : `${CapitalizeFirst(cityName)} Pre Construction & New Detached homes For Sale (2027) | Condomonk`,
     description: !["calgary", "edmonton"].includes(city)
       ? `Explore ${data.preconstructions.length}+ pre construction detached homes in ${cityName}. Find affordable new construction detached homes with updated floor plans & pricing.`
       : `Find New Detached homes for sale in ${CapitalizeFirst(cityName)} | Check out plans, pricing, and availability`,
@@ -118,7 +118,7 @@ export default async function DetachedPage({ params }) {
         url,
         priceCurrency: "CAD",
         price,
-        priceValidUntil: "2026-12-31",
+        priceValidUntil: "2027-12-31",
         availability: "https://schema.org/InStock",
         seller: { "@type": "Organization", name: developerName },
         hasMerchantReturnPolicy: {

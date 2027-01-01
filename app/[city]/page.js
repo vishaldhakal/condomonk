@@ -171,11 +171,11 @@ export async function generateMetadata({ params }, parent) {
   //     )} | Check out plans, pricing, and availability`;
 
   const title = !["calgary", "edmonton"].includes(city)
-    ? `New Pre Construction Homes in ${CapitalizeFirst(cleanCity)}, Ontario (2026) | Condomonk`
-    : `${CapitalizeFirst(cleanCity)} Pre Construction & New Homes For Sale (2026) | Condomonk`;
+    ? `New Pre Construction Homes in ${CapitalizeFirst(cleanCity)}, Ontario (2027) | Condomonk`
+    : `${CapitalizeFirst(cleanCity)} Pre Construction & New Homes For Sale (2027) | Condomonk`;
 
   const description = !["calgary", "edmonton"].includes(city)
-    ? `Browse 120+ pre construction homes in ${CapitalizeFirst(cleanCity)}, Ontario for 2026. Explore new condos, townhomes & detached homes with pricing, floor plans & VIP access. Updated daily.`
+    ? `Browse 120+ pre construction homes in ${CapitalizeFirst(cleanCity)}, Ontario for 2027. Explore new condos, townhomes & detached homes with pricing, floor plans & VIP access. Updated daily.`
     : `Find new homes for sale in ${CapitalizeFirst(cleanCity)} | Check out plans, pricing, and availability`;
 
   return {
@@ -271,7 +271,7 @@ export default async function CityPage({ params }) {
         url,
         priceCurrency: "CAD",
         price,
-        priceValidUntil: "2026-12-31",
+        priceValidUntil: "2027-12-31",
         availability: "https://schema.org/InStock",
         seller: { "@type": "Organization", name: developerName },
         hasMerchantReturnPolicy: {
@@ -404,7 +404,7 @@ export default async function CityPage({ params }) {
       <>
         Pre Construction Homes in{" "}
         <span className="text-teal-600">{CapitalizeFirst(cleanCity)}</span>,
-        Ontario (2026)
+        Ontario (2027)
       </>
     );
   };
